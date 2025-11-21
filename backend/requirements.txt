@@ -1,0 +1,48 @@
+# API Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.25
+asyncpg==0.29.0
+alembic==1.13.1
+psycopg2-binary==2.9.9
+
+# Celery & Redis
+celery==5.3.6
+redis==5.0.1
+flower==2.0.1
+
+# Scraping
+beautifulsoup4==4.12.3
+lxml==5.1.0
+playwright==1.41.1
+requests==2.31.0
+aiohttp==3.9.1
+
+# ML & Data
+scikit-learn==1.4.0
+pandas==2.2.0
+numpy==1.26.3
+prophet==1.1.5
+
+# Alertes
+python-telegram-bot==20.7
+slack-sdk==3.26.2
+python-multipart==0.0.6
+
+# Auth & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+
+# Monitoring
+prometheus-client==0.19.0
+sentry-sdk[fastapi]==1.40.0
+
+# Utils
+httpx==0.26.0
+tenacity==8.2.3
+python-dateutil==2.8.2
